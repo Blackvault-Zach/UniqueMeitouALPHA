@@ -18,10 +18,10 @@ The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together 
 
 ## Install
 
-1. Download `UniqueMeitou-0.0.3.zip` from the Releases page.
+1. Download [`release/UniqueMeitou-0.0.3.zip`](release/UniqueMeitou-0.0.3.zip).
 2. Extract it into `Kenshi\mods\` so the files sit in `Kenshi\mods\UniqueMeitou\`.
 3. Enable **UniqueMeitou** in the mod list.
-4. Optional: subscribe to and enable **LEAF** for the moving cloth.
+4. Optional: subscribe to and enable **LEAF** for the cloth.
 
 Requires Meitou 0.31.0 or newer.
 
