@@ -13,7 +13,7 @@ The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together 
 
 - Every Meitou copy of these weapons uses the new model and texture, whoever carries it.
 - Meitou copies already in a save are converted when the save loads.
-- With **LEAF** installed and enabled, the wakizashi cloth and the Exile Plank cloth hang and swing. Without it they are still shown on the weapons, not moving.
+- The wakizashi cloth and the Exile Plank cloth need **LEAF** installed and enabled; LEAF hangs and swings them. Without LEAF the weapons show without their cloth.
 - Adds a test start, **UniqueMeitou Test**, at The Hub with a squad carrying all four weapons.
 
 ## Install
