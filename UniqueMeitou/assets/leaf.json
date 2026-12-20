@@ -13,6 +13,13 @@
       "hang": 1.0,
       "max_swing": 45,
       "material": "14-UniqueMeitou.mod"
+    },
+    {
+      "mesh": "moon_cleaver_um.mesh",
+      "attach_rig": "moon_cloth.mesh",
+      "hang": 1.0,
+      "max_swing": 60,
+      "material": "21-UniqueMeitou.mod"
     }
   ]
 }

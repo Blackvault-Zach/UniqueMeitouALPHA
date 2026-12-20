@@ -26,5 +26,5 @@ jobs:
             gh release upload "v$V" "$f" --clobber
           else
             gh release create "v$V" "$f" --target "$GITHUB_SHA" --prerelease --title "UniqueMeitou $V (alpha)" \
-              --notes "Pre-built mod. Extract into Kenshi\\mods\\ so the files sit in Kenshi\\mods\\UniqueMeitou\\, then enable UniqueMeitou in the mod list. LEAF (optional) makes the wakizashi and Exile Plank cloth move."
+              --notes "Pre-built mod. Extract into Kenshi\\mods\\ so the files sit in Kenshi\\mods\\UniqueMeitou\\, then enable UniqueMeitou in the mod list. LEAF (optional) makes the wakizashi, Exile Plank and Moon Cleaver cloth move."
           fi

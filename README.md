@@ -8,17 +8,18 @@ Unique models for Meitou-grade weapons in Kenshi, for the Meitou client.
 | Katana | Koin |
 | Wakizashi (with a black cloth tied below the saya mouth) | Lady Kana, Slave Mistress Grace, Slave Mistress Ren |
 | Exile Plank (with a cloth wrap) | Gorrillo |
+| Moon Cleaver (with a black cloth hanging from a ring on the pommel) | The Preacher |
 
 The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together they form a daisho.
 
 - Every Meitou copy of these weapons uses the new model and texture, whoever carries it.
 - Meitou copies already in a save are converted when the save loads.
-- The wakizashi cloth and the Exile Plank cloth need **LEAF** installed and enabled; LEAF hangs and swings them. Without LEAF the weapons show without their cloth.
-- Adds a test start, **UniqueMeitou Test**, at The Hub with a squad carrying all four weapons.
+- The wakizashi, Exile Plank and Moon Cleaver cloths need **LEAF** installed and enabled; LEAF hangs and swings them. Without LEAF the weapons show without their cloth (and the Moon Cleaver without its ring).
+- Adds a test start, **UniqueMeitou Test**, at The Hub with a squad carrying all five weapons.
 
 ## Install
 
-1. Download [`release/UniqueMeitou-0.0.3.zip`](release/UniqueMeitou-0.0.3.zip).
+1. Download [`release/UniqueMeitou-0.0.4.zip`](release/UniqueMeitou-0.0.4.zip).
 2. Extract it into `Kenshi\mods\` so the files sit in `Kenshi\mods\UniqueMeitou\`.
 3. Enable **UniqueMeitou** in the mod list.
 4. Optional: subscribe to and enable **LEAF** for the cloth.

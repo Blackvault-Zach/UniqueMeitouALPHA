@@ -9,8 +9,8 @@ using Meitou.Modding;
 namespace UniqueMeitou;
 
 /// <summary>
-/// The mod's entry, named by "entry" in meitou.json. The data (UniqueMeitou.mod) adds the new Meitou Falling Sun, Katana, Wakizashi and Exile
-/// Plank and gives them to everything that carried the old ones. The code keeps each of them in its own look: old Meitou copies a save holds are
+/// The mod's entry, named by "entry" in meitou.json. The data (UniqueMeitou.mod) adds the new Meitou Falling Sun, Katana, Wakizashi, Exile
+/// Plank and Moon Cleaver and gives them to everything that carried the old ones. The code keeps each of them in its own look: old Meitou copies a save holds are
 /// converted as each saved item is read, and a character that spawns with one always gets that weapon's own maker and model (the game rolls a
 /// character's maker from all its "weapon level" entries for every weapon, so a character with two of these could get one in the other's look).
 /// </summary>
@@ -40,6 +40,7 @@ public sealed class UniqueMeitouMod : IMod
         ["476-gamedata.base"] = new("16-UniqueMeitou.mod", "8-UniqueMeitou.mod", "9-UniqueMeitou.mod"),   // Katana (daisho with the wakizashi)
         ["1020-gamedata.base"] = new("7-UniqueMeitou.mod", "8-UniqueMeitou.mod", "9-UniqueMeitou.mod"),   // Wakizashi
         ["56728-Dialogue.mod"] = new("10-UniqueMeitou.mod", "11-UniqueMeitou.mod", "12-UniqueMeitou.mod"), // Exile Plank
+        ["52300-rebirth.mod"] = new("18-UniqueMeitou.mod", "19-UniqueMeitou.mod", "20-UniqueMeitou.mod"), // Moon Cleaver
     };
 
     /// <summary>
