@@ -1,0 +1,37 @@
+# UniqueMeitou (alpha)
+
+Unique models for Meitou-grade weapons in Kenshi, for the Meitou client.
+
+| Weapon | Carried by |
+|---|---|
+| Falling Sun | Mad Cat-Lon |
+| Katana | Koin |
+| Wakizashi (with a black cloth tied below the saya mouth) | Lady Kana, Slave Mistress Grace, Slave Mistress Ren |
+| Exile Plank (with a cloth wrap) | Gorrillo |
+
+The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together they form a daisho.
+
+- Every Meitou copy of these weapons uses the new model and texture, whoever carries it.
+- Meitou copies already in a save are converted when the save loads.
+- With **LEAF** installed and enabled, the wakizashi cloth and the Exile Plank cloth hang and swing. Without it they are still shown on the weapons, not moving.
+- Adds a test start, **UniqueMeitou Test**, at The Hub with a squad carrying all four weapons.
+
+## Install
+
+1. Download `UniqueMeitou-0.0.3.zip` from the Releases page.
+2. Extract it into `Kenshi\mods\` so the files sit in `Kenshi\mods\UniqueMeitou\`.
+3. Enable **UniqueMeitou** in the mod list.
+4. Optional: subscribe to and enable **LEAF** for the moving cloth.
+
+Requires Meitou 0.31.0 or newer.
+
+## Build from source
+
+- .NET SDK with `net11.0`, and the `Meitou.References` NuGet package (version set by `MeitouVersion` in `Directory.Build.props`).
+- `dotnet build UniqueMeitou/UniqueMeitou.csproj`. After a build it copies the mod into `Kenshi\mods\UniqueMeitou` (path from `KENSHI_PATH`, else the default Steam folder; the game must be closed).
+
+## Files
+
+- `UniqueMeitou/UniqueMeitou.mod`: the game data (weapons, their textures and makers, the carriers, the test start).
+- `UniqueMeitou/UniqueMeitouMod.cs`: the code part.
+- `UniqueMeitou/assets/`: models (`.mesh`), textures (`.dds`), cloth rigs (`.skeleton`) and the LEAF rules (`leaf.json`).

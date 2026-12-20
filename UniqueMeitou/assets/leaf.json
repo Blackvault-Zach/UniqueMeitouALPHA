@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "mesh": "wakizashi_um_sheath.mesh",
+      "attach_rig": "wakizashi_cloth.mesh",
+      "hang": 1.0,
+      "max_swing": 45,
+      "material": "13-UniqueMeitou.mod"
+    },
+    {
+      "mesh": "exile_plank_um.mesh",
+      "attach_rig": "exile_cloth.mesh",
+      "hang": 1.0,
+      "max_swing": 45,
+      "material": "14-UniqueMeitou.mod"
+    }
+  ]
+}

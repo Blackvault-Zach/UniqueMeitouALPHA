@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- UniqueMeitou: unique models for the Meitou Falling Sun, Wakizashi and Exile Plank. Data in UniqueMeitou.mod; code converts copies already in a save on load. -->
+
+  <PropertyGroup>
+    <AssemblyName>UniqueMeitou</AssemblyName>
+    <RootNamespace>UniqueMeitou</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Meitou.References" Version="$(MeitouVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="meitou.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="UniqueMeitou.mod" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="assets\*.mesh;assets\*.dds;assets\*.skeleton;assets\leaf.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- The shared DeployMod copies dll, manifest and .mod; the models, textures, cloth rigs and LEAF rules go beside them. -->
+  <Target Name="DeployAssets" AfterTargets="DeployMod" Condition="Exists('$(KenshiModsDir)')">
+    <Copy SourceFiles="@(None->WithMetadataValue('Extension','.mesh'));@(None->WithMetadataValue('Extension','.dds'));@(None->WithMetadataValue('Extension','.skeleton'));@(None->WithMetadataValue('Filename','leaf'))" DestinationFolder="$(KenshiModsDir)$(AssemblyName)" />
+  </Target>
+
+</Project>
