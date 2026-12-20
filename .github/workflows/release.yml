@@ -1,0 +1,30 @@
+name: release
+# Publishes release/UniqueMeitou-<version>.zip as a GitHub release when meitou.json's version or the release zip changes on main (or by hand).
+on:
+  push:
+    branches: [main]
+    paths: [UniqueMeitou/meitou.json, release/**, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        id: v
+        run: echo "version=$(jq -r .version UniqueMeitou/meitou.json)" >> "$GITHUB_OUTPUT"
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          f="release/UniqueMeitou-$V.zip"
+          test -f "$f"
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" "$f" --clobber
+          else
+            gh release create "v$V" "$f" --target "$GITHUB_SHA" --prerelease --title "UniqueMeitou $V (alpha)" \
+              --notes "Pre-built mod. Extract into Kenshi\\mods\\ so the files sit in Kenshi\\mods\\UniqueMeitou\\, then enable UniqueMeitou in the mod list. LEAF (optional) makes the wakizashi and Exile Plank cloth move."
+          fi
