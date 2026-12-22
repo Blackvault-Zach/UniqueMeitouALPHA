@@ -10,7 +10,7 @@ namespace UniqueMeitou;
 
 /// <summary>
 /// The mod's entry, named by "entry" in meitou.json. The data (UniqueMeitou.mod) adds the new Meitou Falling Sun, Katana, Wakizashi, Exile
-/// Plank and Moon Cleaver and gives them to everything that carried the old ones. The code keeps each of them in its own look: old Meitou copies a save holds are
+/// Plank, Moon Cleaver and Fragment Axe and gives them to everything that carried the old ones. The code keeps each of them in its own look: old Meitou copies a save holds are
 /// converted as each saved item is read, and a character that spawns with one always gets that weapon's own maker and model (the game rolls a
 /// character's maker from all its "weapon level" entries for every weapon, so a character with two of these could get one in the other's look).
 /// </summary>
@@ -41,6 +41,7 @@ public sealed class UniqueMeitouMod : IMod
         ["1020-gamedata.base"] = new("7-UniqueMeitou.mod", "8-UniqueMeitou.mod", "9-UniqueMeitou.mod"),   // Wakizashi
         ["56728-Dialogue.mod"] = new("10-UniqueMeitou.mod", "11-UniqueMeitou.mod", "12-UniqueMeitou.mod"), // Exile Plank
         ["52300-rebirth.mod"] = new("18-UniqueMeitou.mod", "19-UniqueMeitou.mod", "20-UniqueMeitou.mod"), // Moon Cleaver
+        ["477-gamedata.base"] = new("23-UniqueMeitou.mod", "24-UniqueMeitou.mod", "25-UniqueMeitou.mod"), // Fragment Axe
     };
 
     /// <summary>
@@ -169,6 +170,9 @@ public sealed class UniqueMeitouMod : IMod
             try { missing = LeafRing.Patch(s_context!.Harmony, leaf.Assembly); }
             catch (Exception e) { missing = e.GetType().Name + ": " + e.Message; }
             s_context?.Log(missing is null ? "LEAF: the Moon Cleaver's knot slides round its ring." : "LEAF: the Moon Cleaver's knot stays put on its ring; not found: " + missing);
+            try { missing = FingerRing.Patch(s_context!.Harmony, leaf.Assembly); }
+            catch (Exception e) { missing = e.GetType().Name + ": " + e.Message; }
+            s_context?.Log(missing is null ? "LEAF: the Fragment Axe's ring and finger swing." : "LEAF: the Fragment Axe's ring is left to LEAF's own springs; not found: " + missing);
             var dir = leaf.GetField("KenshiDir", BindingFlags.Public | BindingFlags.Static);
             var files = decide.GetField("s_files", BindingFlags.NonPublic | BindingFlags.Static);
             if (dir?.GetValue(null) is not string current || files is null)

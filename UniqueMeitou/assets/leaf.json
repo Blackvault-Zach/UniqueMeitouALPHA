@@ -58,6 +58,7 @@
         "LEAF_chain_t0_10": { "max_swing": 75, "stiffness": 0.5, "damping": 0.7, "twist_to_gravity": true, "max_twist": 0 }
       },
       "material": "21-UniqueMeitou.mod"
-    }
+    },
+  {"mesh": "fragment_axe_um.mesh", "attach_rig": "fragment_ring.mesh", "hang": 1.0, "max_swing": 90, "radius": 0, "settle": 0.4, "links": {"LEAF_chain_t0_00": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 100, "stiffness": 0.4, "damping": 0.6}, "LEAF_chain_t0_01": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 70, "stiffness": 0.6, "damping": 0.8, "max_twist": 124}, "LEAF_chain_t0_02": {"cap_axis": "posed", "max_swing": 40, "stiffness": 0.6, "damping": 0.7, "twist_to_gravity": true, "max_twist": 0}}, "material": "26-UniqueMeitou.mod"}
   ]
 }

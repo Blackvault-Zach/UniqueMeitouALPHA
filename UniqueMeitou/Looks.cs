@@ -15,14 +15,14 @@ namespace UniqueMeitou;
 static class Looks
 {
     /// <summary>
-    /// The Moon Cleaver cloth's material record. Its texture's alpha says where the metal is: the ring only.
+    /// The material records of the Moon Cleaver's cloth and the Fragment Axe's ring. Their textures' alpha says where the metal is: the rings only.
     /// </summary>
-    const string RingMaterial = "21-UniqueMeitou.mod";
+    static readonly string[] RingMaterials = ["21-UniqueMeitou.mod", "26-UniqueMeitou.mod"];
 
     /// <summary>
     /// The meshes that keep their detail.
     /// </summary>
-    static readonly string[] Detailed = ["falling_sun_um.mesh"];
+    static readonly string[] Detailed = ["falling_sun_um.mesh", "fragment_axe_um.mesh"];
 
     /// <summary>
     /// The nearest a reduced level of those may start, in units (10 = 1 m).
@@ -41,7 +41,7 @@ static class Looks
         s_metal = material is null ? null : AccessTools.Field(material.ReturnType, "ArmourMetal");
         s_sheen = material is null ? null : AccessTools.Field(material.ReturnType, "Sheen");
         if (material is null || s_metal?.FieldType != typeof(bool) || s_sheen?.FieldType != typeof(Vector4) || !material.GetParameters().Any(p => p.Name == "part"))
-            context.LogError("CharacterContent.ItemMaterial not as expected: the Moon Cleaver's ring stays matte.");
+            context.LogError("CharacterContent.ItemMaterial not as expected: the rings stay matte.");
         else
             context.Harmony.Patch(material, postfix: new HarmonyMethod(typeof(Looks), nameof(PolishRing)));
 
@@ -57,7 +57,7 @@ static class Looks
     /// </summary>
     static void PolishRing(CharacterPart part, object __result)
     {
-        if (part.Material?.StringId != RingMaterial) return;
+        if (part.Material?.StringId is not { } id || !RingMaterials.Contains(id)) return;
         var sheen = (Vector4)s_sheen!.GetValue(__result)!;
         sheen.W = 1f;
         s_sheen.SetValue(__result, sheen);
