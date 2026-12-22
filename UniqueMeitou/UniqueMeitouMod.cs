@@ -66,6 +66,7 @@ public sealed class UniqueMeitouMod : IMod
         else
             context.Harmony.Patch(maker, postfix: new HarmonyMethod(typeof(UniqueMeitouMod), nameof(KeepLook)));
         PointLeafAtKenshi(context);
+        Looks.Patch(context);
         context.Log("UniqueMeitou loaded.");
     }
 
@@ -164,6 +165,10 @@ public sealed class UniqueMeitouMod : IMod
                 s_context?.Log("LEAF: not loaded; nothing to point.");
                 return;
             }
+            string? missing;
+            try { missing = LeafRing.Patch(s_context!.Harmony, leaf.Assembly); }
+            catch (Exception e) { missing = e.GetType().Name + ": " + e.Message; }
+            s_context?.Log(missing is null ? "LEAF: the Moon Cleaver's knot slides round its ring." : "LEAF: the Moon Cleaver's knot stays put on its ring; not found: " + missing);
             var dir = leaf.GetField("KenshiDir", BindingFlags.Public | BindingFlags.Static);
             var files = decide.GetField("s_files", BindingFlags.NonPublic | BindingFlags.Static);
             if (dir?.GetValue(null) is not string current || files is null)

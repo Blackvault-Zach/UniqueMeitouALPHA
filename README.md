@@ -19,7 +19,7 @@ The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together 
 
 ## Install
 
-1. Download [`release/UniqueMeitou-0.0.4.zip`](release/UniqueMeitou-0.0.4.zip).
+1. Download [`release/UniqueMeitou-0.0.5.zip`](release/UniqueMeitou-0.0.5.zip).
 2. Extract it into `Kenshi\mods\` so the files sit in `Kenshi\mods\UniqueMeitou\`.
 3. Enable **UniqueMeitou** in the mod list.
 4. Optional: subscribe to and enable **LEAF** for the cloth.
@@ -34,5 +34,5 @@ Requires Meitou 0.31.0 or newer.
 ## Files
 
 - `UniqueMeitou/UniqueMeitou.mod`: the game data (weapons, their textures and makers, the carriers, the test start).
-- `UniqueMeitou/UniqueMeitouMod.cs`: the code part.
+- `UniqueMeitou/UniqueMeitouMod.cs`, `LeafRing.cs`, `Looks.cs`: the code part (save conversion, how the Moon Cleaver's ring moves, how the metal and detail are drawn).
 - `UniqueMeitou/assets/`: models (`.mesh`), textures (`.dds`), cloth rigs (`.skeleton`) and the LEAF rules (`leaf.json`).

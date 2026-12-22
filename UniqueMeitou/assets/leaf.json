@@ -5,6 +5,23 @@
       "attach_rig": "wakizashi_cloth.mesh",
       "hang": 1.0,
       "max_swing": 45,
+      "radius": 0.06,
+      "colliders": [
+        { "a": [0.0, 1.15, -0.064], "b": [0.0, 3.4, 0.028], "r": 0.115 },
+        { "a": [0.0, 1.15, 0.106], "b": [0.0, 3.4, 0.198], "r": 0.115 },
+        { "a": [0.0, 1.15, 0.276], "b": [0.0, 3.4, 0.368], "r": 0.115 },
+        { "a": [0.0, 3.4, 0.028], "b": [0.0, 5.8, -0.016], "r": 0.115 },
+        { "a": [0.0, 3.4, 0.198], "b": [0.0, 5.8, 0.154], "r": 0.115 },
+        { "a": [0.0, 3.4, 0.368], "b": [0.0, 5.8, 0.324], "r": 0.115 },
+        { "a": [0.0, 5.8, -0.016], "b": [0.0, 8.1, -0.203], "r": 0.115 },
+        { "a": [0.0, 5.8, 0.154], "b": [0.0, 8.1, -0.033], "r": 0.115 },
+        { "a": [0.0, 5.8, 0.324], "b": [0.0, 8.1, 0.137], "r": 0.115 },
+        { "a": [0.0, 8.1, -0.203], "b": [0.0, 10.25, -0.477], "r": 0.115 },
+        { "a": [0.0, 8.1, -0.033], "b": [0.0, 10.25, -0.307], "r": 0.115 },
+        { "a": [0.0, 8.1, 0.137], "b": [0.0, 10.25, -0.137], "r": 0.115 },
+        { "a": [0.0, -2.25, -0.132], "b": [0.0, 0.6, 0.051], "r": 0.21 },
+        { "a": [-0.33, 0.95, 0.1], "b": [0.33, 0.95, 0.1], "r": 0.17 }
+      ],
       "material": "13-UniqueMeitou.mod"
     },
     {
@@ -17,8 +34,29 @@
     {
       "mesh": "moon_cleaver_um.mesh",
       "attach_rig": "moon_cloth.mesh",
-      "hang": 0.45,
-      "max_swing": 75,
+      "hang": 1.0,
+      "cap_axis": "hang",
+      "max_swing": 90,
+      "radius": 0.12,
+      "settle": 0.4,
+      "colliders": [
+        { "a": [0, -2.8, 0.015], "b": [0, 0.4, 0.015], "r": 0.264 },
+        { "a": [0, 0.65, -0.35], "b": [0, 0.65, 1.1], "r": 0.264 },
+        { "a": [0, 1.0, 0.35], "b": [0, 7.2, 0.35], "r": 0.48 }
+      ],
+      "links": {
+        "LEAF_chain_t0_00": { "hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 100, "radius": 0, "stiffness": 0.47, "damping": 0.6 },
+        "LEAF_chain_t0_01": { "hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 100, "radius": 0, "stiffness": 0.93, "damping": 0.6, "max_twist": 123 },
+        "LEAF_chain_t0_02": { "radius": 0, "max_swing": 35, "stiffness": 0.9, "damping": 0.9 },
+        "LEAF_chain_t0_03": { "max_swing": 75, "stiffness": 0.3, "damping": 0.45 },
+        "LEAF_chain_t0_04": { "max_swing": 75, "stiffness": 0.33, "damping": 0.49 },
+        "LEAF_chain_t0_05": { "max_swing": 75, "stiffness": 0.36, "damping": 0.52 },
+        "LEAF_chain_t0_06": { "max_swing": 75, "stiffness": 0.39, "damping": 0.56 },
+        "LEAF_chain_t0_07": { "max_swing": 75, "stiffness": 0.41, "damping": 0.59 },
+        "LEAF_chain_t0_08": { "max_swing": 75, "stiffness": 0.44, "damping": 0.63 },
+        "LEAF_chain_t0_09": { "max_swing": 75, "stiffness": 0.47, "damping": 0.66 },
+        "LEAF_chain_t0_10": { "max_swing": 75, "stiffness": 0.5, "damping": 0.7, "twist_to_gravity": true, "max_twist": 0 }
+      },
       "material": "21-UniqueMeitou.mod"
     }
   ]
