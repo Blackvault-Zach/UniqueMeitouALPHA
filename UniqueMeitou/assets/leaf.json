@@ -59,6 +59,36 @@
       },
       "material": "21-UniqueMeitou.mod"
     },
-  {"mesh": "fragment_axe_um.mesh", "attach_rig": "fragment_ring.mesh", "hang": 1.0, "max_swing": 90, "radius": 0, "settle": 0.4, "links": {"LEAF_chain_t0_00": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 100, "stiffness": 0.4, "damping": 0.6}, "LEAF_chain_t0_01": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 70, "stiffness": 0.6, "damping": 0.8, "max_twist": 124}, "LEAF_chain_t0_02": {"cap_axis": "posed", "max_swing": 40, "stiffness": 0.6, "damping": 0.7, "twist_to_gravity": true, "max_twist": 0}}, "material": "26-UniqueMeitou.mod"}
+  {"mesh": "fragment_axe_um.mesh", "attach_rig": "fragment_ring.mesh", "hang": 1.0, "max_swing": 90, "radius": 0, "settle": 0.4, "links": {"LEAF_chain_t0_00": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 100, "stiffness": 0.4, "damping": 0.6}, "LEAF_chain_t0_01": {"hinge": [0, 0, 1], "cap_axis": "posed", "max_swing": 70, "stiffness": 0.6, "damping": 0.8, "max_twist": 124}, "LEAF_chain_t0_02": {"cap_axis": "posed", "max_swing": 40, "stiffness": 0.6, "damping": 0.7, "twist_to_gravity": true, "max_twist": 0}}, "material": "26-UniqueMeitou.mod"},
+  {"mesh": "staff_um.mesh", "attach_rig": "staff_cloth.mesh", "hang": 1.0, "cap_axis": "hang", "max_swing": 76, "radius": 0.1, "settle": 0.4, "colliders": [{"a": [0, -5.2, 0], "b": [0, 14.3, 0], "r": 0.225}], "links": {
+    "LEAF_chain_t0_00": {"stiffness": 0.54, "damping": 0.9, "wind": 1.42, "radius": 0.02, "cap_axis": "posed", "max_swing": 100},
+    "LEAF_chain_t0_01": {"stiffness": 0.5, "damping": 0.62, "wind": 2.57},
+    "LEAF_chain_t0_02": {"stiffness": 0.506, "damping": 0.56, "wind": 2.8},
+    "LEAF_chain_t0_03": {"stiffness": 0.396, "damping": 0.54, "wind": 2.83},
+    "LEAF_chain_t0_04": {"stiffness": 0.43, "damping": 0.54, "wind": 3.63},
+    "LEAF_chain_t0_05": {"stiffness": 0.462, "damping": 0.56, "wind": 3.5},
+    "LEAF_chain_t0_06": {"stiffness": 0.378, "damping": 0.6, "wind": 3.35, "twist_to_gravity": true, "max_twist": 0.125},
+    "LEAF_chain_t1_00": {"stiffness": 0.66, "damping": 0.9, "wind": 1.54, "radius": 0.02, "cap_axis": "posed", "max_swing": 100},
+    "LEAF_chain_t1_01": {"stiffness": 0.45, "damping": 0.62, "wind": 2.19},
+    "LEAF_chain_t1_02": {"stiffness": 0.46, "damping": 0.56, "wind": 3.02},
+    "LEAF_chain_t1_03": {"stiffness": 0.484, "damping": 0.54, "wind": 3.08},
+    "LEAF_chain_t1_04": {"stiffness": 0.387, "damping": 0.54, "wind": 3.09},
+    "LEAF_chain_t1_05": {"stiffness": 0.42, "damping": 0.56, "wind": 3.78},
+    "LEAF_chain_t1_06": {"stiffness": 0.462, "damping": 0.6, "wind": 3.64, "twist_to_gravity": true, "max_twist": 0.125},
+    "LEAF_chain_t2_00": {"stiffness": 0.6, "damping": 0.9, "wind": 1.66, "radius": 0.02, "cap_axis": "posed", "max_swing": 100},
+    "LEAF_chain_t2_01": {"stiffness": 0.55, "damping": 0.62, "wind": 2.38},
+    "LEAF_chain_t2_02": {"stiffness": 0.414, "damping": 0.56, "wind": 2.58},
+    "LEAF_chain_t2_03": {"stiffness": 0.44, "damping": 0.54, "wind": 3.33},
+    "LEAF_chain_t2_04": {"stiffness": 0.473, "damping": 0.54, "wind": 3.36},
+    "LEAF_chain_t2_05": {"stiffness": 0.378, "damping": 0.56, "wind": 3.22},
+    "LEAF_chain_t2_06": {"stiffness": 0.42, "damping": 0.6, "wind": 3.93, "twist_to_gravity": true, "max_twist": 0.125},
+    "LEAF_chain_t3_00": {"stiffness": 0.54, "damping": 0.9, "wind": 1.42, "radius": 0.02, "cap_axis": "posed", "max_swing": 100},
+    "LEAF_chain_t3_01": {"stiffness": 0.5, "damping": 0.62, "wind": 2.57},
+    "LEAF_chain_t3_02": {"stiffness": 0.506, "damping": 0.56, "wind": 2.8},
+    "LEAF_chain_t3_03": {"stiffness": 0.396, "damping": 0.54, "wind": 2.83},
+    "LEAF_chain_t3_04": {"stiffness": 0.43, "damping": 0.54, "wind": 3.63},
+    "LEAF_chain_t3_05": {"stiffness": 0.462, "damping": 0.56, "wind": 3.5},
+    "LEAF_chain_t3_06": {"stiffness": 0.378, "damping": 0.6, "wind": 3.35, "twist_to_gravity": true, "max_twist": 0.125}
+  }, "material": "31-UniqueMeitou.mod"}
   ]
 }
