@@ -1,6 +1,6 @@
 {
   "id": "uniquemeitou",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "apiVersion": 9,
   "gameVersion": ">=0.31.0",
   "assemblies": [
