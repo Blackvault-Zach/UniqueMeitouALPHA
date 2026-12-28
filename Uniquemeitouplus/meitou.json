@@ -1,0 +1,10 @@
+{
+  "id": "uniquemeitouplus",
+  "version": "0.0.1",
+  "apiVersion": 9,
+  "gameVersion": ">=0.42.0",
+  "assemblies": [
+    "UniqueMeitouPLUS.dll"
+  ],
+  "entry": "UniqueMeitouPLUS.UniqueMeitouPlusMod"
+}

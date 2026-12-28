@@ -43,6 +43,7 @@ public sealed class UniqueMeitouMod : IMod
         ["52300-rebirth.mod"] = new("18-UniqueMeitou.mod", "19-UniqueMeitou.mod", "20-UniqueMeitou.mod"), // Moon Cleaver
         ["477-gamedata.base"] = new("23-UniqueMeitou.mod", "24-UniqueMeitou.mod", "25-UniqueMeitou.mod"), // Fragment Axe
         ["52302-rebirth.mod"] = new("28-UniqueMeitou.mod", "29-UniqueMeitou.mod", "30-UniqueMeitou.mod"), // Staff
+        ["52299-rebirth.mod"] = new("33-UniqueMeitou.mod", "34-UniqueMeitou.mod", "35-UniqueMeitou.mod"), // Paladin's Cross
     };
 
     /// <summary>

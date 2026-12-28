@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- UniqueMeitou PLUS: the carriers of the UniqueMeitou weapons reworked too. Data in UniqueMeitouPLUS.mod; code draws a carrier's own head and body. -->
+
+  <PropertyGroup>
+    <AssemblyName>UniqueMeitouPLUS</AssemblyName>
+    <RootNamespace>UniqueMeitouPLUS</RootNamespace>
+    <Optimize>true</Optimize> <!-- the plain (Debug) build is the one that goes to the game: the cloth is far slower unoptimised -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Meitou.References" Version="$(MeitouVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="meitou.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="UniqueMeitouPLUS.mod" CopyToOutputDirectory="PreserveNewest" />
+    <ModAsset Include="assets\*.mesh;assets\*.dds;assets\*.png;assets\*.bod2;assets\*.sheet;assets\*.sheets;assets\*.plates" Exclude="assets\*_leaf.mesh" />
+  </ItemGroup>
+
+  <!-- The shared DeployMod copies dll, manifest and .mod; the models, textures, cloth sheets, plate lists and the body file go beside them. -->
+  <Target Name="DeployAssets" AfterTargets="DeployMod" Condition="Exists('$(KenshiModsDir)')">
+    <Copy SourceFiles="@(ModAsset)" DestinationFolder="$(KenshiModsDir)$(AssemblyName)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

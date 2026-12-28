@@ -22,7 +22,7 @@ static class Looks
     /// <summary>
     /// The meshes that keep their detail.
     /// </summary>
-    static readonly string[] Detailed = ["falling_sun_um.mesh", "fragment_axe_um.mesh"];
+    static readonly string[] Detailed = ["falling_sun_um.mesh", "fragment_axe_um.mesh", "paladins_cross_um.mesh"];
 
     /// <summary>
     /// The nearest a reduced level of those may start, in units (10 = 1 m).

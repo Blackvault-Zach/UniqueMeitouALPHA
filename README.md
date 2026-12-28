@@ -11,6 +11,7 @@ Unique models for Meitou-grade weapons in Kenshi, for the Meitou client.
 | Moon Cleaver (with a black cloth hanging from a ring on the pommel) | The Preacher |
 | Fragment Axe (carved dark wood with obsidian teeth, and a ring of severed fingers on the handle) | Esata the Stone Golem, Mukai The Mountain |
 | Staff (carved indigo and gold waves, with a cloth tied at each end) | Spider Foreman |
+| Paladin's Cross (ornate gold cross hilt, black leather and gold wire grip, ruby in the pommel) | Holy Lord Phoenix |
 
 The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together they form a daisho.
 
@@ -21,7 +22,7 @@ The katana and wakizashi share their fittings (saya, tsuka, tsuba), so together 
 
 ## Install
 
-1. Download [`release/UniqueMeitou-0.0.6.zip`](release/UniqueMeitou-0.0.6.zip).
+1. Download [`release/UniqueMeitou-0.0.7.zip`](release/UniqueMeitou-0.0.7.zip).
 2. Extract it into `Kenshi\mods\` so the files sit in `Kenshi\mods\UniqueMeitou\`.
 3. Enable **UniqueMeitou** in the mod list.
 4. Optional: subscribe to and enable **LEAF** for the cloths and rings.
@@ -32,6 +33,10 @@ Requires Meitou 0.31.0 or newer.
 
 - .NET SDK with `net11.0`, and the `Meitou.References` NuGet package (version set by `MeitouVersion` in `Directory.Build.props`).
 - `dotnet build UniqueMeitou/UniqueMeitou.csproj`. After a build it copies the mod into `Kenshi\mods\UniqueMeitou` (path from `KENSHI_PATH`, else the default Steam folder; the game must be closed).
+
+## UniqueMeitou PLUS (work in progress)
+
+A separate mod in [`Uniquemeitouplus/`](Uniquemeitouplus/): the carrier of the Paladin's Cross in his own armour, with simulated cloth. It needs this mod.
 
 ## Files
 
